@@ -4,7 +4,7 @@ abbrev: "Minimum Public Discovery Information"
 docname: draft-cui-dawn-mdi-model-latest
 category: info
 ipr: trust200902
-workgroup: "DAWN"
+workgroup: "Discovery of Agents With Names"
 keyword:
   - discovery
   - agents
